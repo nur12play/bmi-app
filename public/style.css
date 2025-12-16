@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+}
+
+/* main container */
+.container {
+    width: 340px;
+    margin: 100px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5a67d8;
+}
+
+/* RESULT PAGE */
+.result-card {
+    width: 380px;
+    margin: 100px auto;
+    padding: 35px;
+    border-radius: 16px;
+    text-align: center;
+    color: white;
+    animation: fadeIn 0.8s ease;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.result-card h1 {
+    font-size: 56px;
+    margin: 15px 0;
+}
+
+.result-card p {
+    font-size: 16px;
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+.result-card a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* COLORS */
+.underweight { background: #3498db; }
+.normal { background: #2ecc71; }
+.overweight { background: #f1c40f; color: #333; }
+.obese { background: #e74c3c; }
+
+/* animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

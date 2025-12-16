@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BMI Result</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div id="result" class="result-card">
+    <h2>Your BMI Result</h2>
+    <h1 id="bmiValue"></h1>
+    <h3 id="bmiCategory"></h3>
+    <p id="bmiMessage"></p>
+    <a href="/">← Calculate Again</a>
+</div>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+
+    const bmi = params.get("bmi");
+    const category = params.get("category");
+
+    const resultDiv = document.getElementById("result");
+    const bmiValue = document.getElementById("bmiValue");
+    const bmiCategory = document.getElementById("bmiCategory");
+    const bmiMessage = document.getElementById("bmiMessage");
+
+    bmiValue.textContent = bmi;
+    bmiCategory.textContent = category;
+
+    if (category === "Underweight") {
+        resultDiv.classList.add("underweight");
+        bmiMessage.textContent = "You may need to gain some weight for better health.";
+    } 
+    else if (category === "Normal weight") {
+        resultDiv.classList.add("normal");
+        bmiMessage.textContent = "Great! Your weight is within the healthy range.";
+    } 
+    else if (category === "Overweight") {
+        resultDiv.classList.add("overweight");
+        bmiMessage.textContent = "Consider a balanced diet and regular exercise.";
+    } 
+    else {
+        resultDiv.classList.add("obese");
+        bmiMessage.textContent = "It is recommended to consult a healthcare professional.";
+    }
+</script>
+
+</body>
+</html>
